@@ -107,7 +107,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+User of the application access the flask chat application through a client side window based on python flask web application. User can use the client side window to read previous messages, send messages and start new message chains. Communication with the client happens through python while user input to the web application. API is used to communicate between users device and the web page. Service build upon the application could be machine-to-machine based chat bot that could moderate the content and react to certain commands. This bot would be hosted or created by a third party moderating his communication thread. API would allow this communication between the bot host server and the web page.
 
 
 
