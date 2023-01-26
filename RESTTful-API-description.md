@@ -129,7 +129,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+The Google Chat API is, at least on a brief look, somewhat similar to the one we are making. It is a pure REST API, as its interactions happen with the fixed operations GET, POST, PATCH and DELETE. It is not a hypermedia API.
+The API's resources include rooms, the members of the rooms, messages, reactions to a message, media attachments to a message and the media resources themselves.
+The messages in the API are posted into chat spaces, which are essentially chat rooms. The spaces have users as members. Messages are always part of a space, so even when two users message each other directly, the conversation is in a "space" with only the two people in it.
+The messages can have media file attached to them. Files are first uploaded as a media resource and then attached to ta message as a separate resource. The users can add reactions to messages that have been posted. These reactions are Unicode strings for emojis.
+An example of a client that uses the Google Chat API would be the service called Google Chat, formerly known as Google Hangouts. It allows for cross-platform chatting and seems to be heavily marketed towards business users. Additionally, it also features assigning tasks to the members of a space.
+
 
 ---
 
