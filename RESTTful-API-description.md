@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-Chat platform API allows multiple different functionalities that are essential to web chatting platforms and enhance the expirience. The API allows the users to write or send hypermedia such as pictures in to the chatting board. Users can create posts with under their username. Posts start new threads and people are able to reply in these threads to continue the discussion. Users can also react to posts for example by giving them a 'thumbs up.' Post can be deleted by the sender. Messages are available to anyone but only registered users are able to leave posts using the API.
+Chat platform API allows multiple different functionalities that are essential to web chatting platforms and enhance the experience. The API allows the users to write or send hypermedia such as pictures in to the chatting board. Users can create posts with under their username. Posts start new threads and people are able to reply in these threads to continue the discussion. Users can also react to posts for example by giving them a 'thumbs up.' Post can be deleted by the sender. Messages are available to anyone but only registered users are able to leave posts using the API.
 
 The Chat platform API could be a part of any larger service that requires a simple text forum for communication. It is able to provide simple features that enable users to follow multiple threads of discussions along with some hypermedia features. It could also be used by a chatbot that could seek certain sentences from recent posts and provide automated answers for example as a part of a automated help desk.
 
