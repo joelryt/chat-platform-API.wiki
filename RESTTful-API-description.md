@@ -46,13 +46,9 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 <bloquote>
 
-Describe the API you are going to implement. Also describe the larger imaginary architecture that would exist around that API - while you do not need to implement these other components, they will be helpful in imagining context for your API. Your API will be a component that stores, and offers an interface to, some important data in the larger ecosystem. Think about a larger system, and then take out one key piece to examine - this will be your API.
+Chat platform API allows multiple different functionalities that are essential to web chatting platforms and enhance the expirience. The API allows the users to write or send hypermedia such as pictures in to the chatting board. Users can create posts with under their username. Posts start new threads and people are able to reply in these threads to continue the discussion. Users can also react to posts for example by giving them a 'thumbs up.' Post can be deleted by the sender. Messages are available to anyone but only registered users are able to leave posts using the API.
 
-Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later. 
-
-A really short version of an overview for the RESTful Web API could be: 
-
-<em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
+The Chat platform API could be a part of any larger service that requires a simple text forum for communication. It is able to provide simple features that enable users to follow multiple threads of discussions along with some hypermedia features. It could also be used by a chatbot that could seek certain sentences from recent posts and provide automated answers for example as a part of a automated help desk.
 
 </bloquote>
 
