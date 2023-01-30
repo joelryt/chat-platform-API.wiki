@@ -148,8 +148,8 @@ An example of a client that uses the Google Chat API would be the service called
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview|Jere Kinnunen|| 
+|Main Concepts and relations|Joel Rytkönen|| 
+|API uses|Joonas Tuutijärvi|| 
+|Related Work|Lauri Klementtilä|| 
 |||| 
