@@ -93,7 +93,12 @@ This section is important because it outlines the concepts that you will later i
 
 The API allows users to create discussion and chat threads. The platform will have all the opened discussion threads and all the replies that have been posted on each thread. Users can open new discussion or chat threads by sending a new message to the API that is not a reply to a previous thread. A thread is a list of messages containing the opening message, i.e., the first message of the thread and all the messages that have been posted as a reply to the opening message or to another reply inside the thread. A message can contain text, hyperlinks, and media. Users can also react to messages. A user has a profile with a unique username, that is shown with each message the user sends. The message history is stored for each user. Users can also save other people’s messages, and these are also stored in the user data. Users need to have a profile to send messages to the API. Without a profile, users can only read messages that other users have posted.
 
-Below is a diagram that shows the relations between threads, opening messages, and replies inside the API:
+Below is a diagram that shows the relations between the main concepts of the API (users, messages, threads, reactions, media):
+
+![API concept relations](https://user-images.githubusercontent.com/59693911/217023189-0979978e-8cc0-49af-948a-124888d65276.png)
+
+
+The diagram below shows how the threads are formed:
 
 ![API main concepts](https://user-images.githubusercontent.com/59693911/215330469-58a05a9d-9989-496d-b5ce-dd50d99868fe.png)
 
