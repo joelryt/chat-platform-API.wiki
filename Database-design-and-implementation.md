@@ -122,7 +122,7 @@ Media Table
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |media_url|String|max 128 characters|Direct web URL to media|Unique, Not Null|Primary Key| 
-|message_id|Intger|-|ID of the message that contained the media link|Not Null|Foreign Key| 
+|message_id|Integer|-|ID of the message that contained the media link|Not Null|Foreign Key| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
