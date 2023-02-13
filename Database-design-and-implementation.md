@@ -168,8 +168,8 @@ Media Table
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Thread & Message|Joonas Tuutijärvi|4h| 
+|Reaction|Lauri Klementtilä|4h| 
+|User|Joel Rytkönen|4h| 
+|Media|Jere Kinnunen|4h| 
 |||| 
