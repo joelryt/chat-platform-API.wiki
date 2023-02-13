@@ -126,6 +126,9 @@ Media Table
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+![ChatAPIdbmodel1](https://user-images.githubusercontent.com/44393530/218570023-981382b7-62be-4027-a2b4-40a4d742eea1.PNG)
+
+
 ---
 
 ## Database implementation
