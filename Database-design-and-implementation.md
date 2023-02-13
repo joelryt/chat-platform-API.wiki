@@ -100,7 +100,7 @@ Message table saves the message to the database and relevant information related
 |message_content|Message content|String maximum 500 characters|Message as a string|X amount of bytes, not null| - |
 |sender|Message sender identification|String maximum 16 characters|User information as a string|X amount of bytes, not null, unique|Foreign key with username|
 |thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null|Foreign key with thread|
-|reply_to_message_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|-|
+|parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
