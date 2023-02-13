@@ -97,8 +97,8 @@ Message table saves the message to the database and relevant information related
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |message_id|Message identification value|Integers|Numerical value which states what message is at question|Unique, not null| Primary key|
-|message_content|Message content|String maximum 64 characters|Message as a string|X amount of bytes, not null| - |
-|username|Message sender identification|String maximum 64 characters|User information as a string|X amount of bytes, not null, unique|Foreign key with username|
+|message_content|Message content|String maximum 500 characters|Message as a string|X amount of bytes, not null| - |
+|sender|Message sender identification|String maximum 16 characters|User information as a string|X amount of bytes, not null, unique|Foreign key with username|
 |thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null|Foreign key with thread|
 |reply_to_message_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|-|
 
