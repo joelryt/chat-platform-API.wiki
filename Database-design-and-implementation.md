@@ -102,6 +102,15 @@ Message table saves the message to the database and relevant information related
 |thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null|Foreign key with thread|
 |parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
 
+Reaction table
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|reaction_id|Reaction identification value|Integers|Numerical value that states which reaction is at question|Unique|Primary Key|
+|reaction_type|Reaction type value|integers|Numerical value of which type of reaction this is|not unique, not nullable|-| 
+|username|Reaction sender identification|String, max 64 characters|Username as a string|Not Unique|foreign key| 
+|message_id|Message identification value|Integers|Id of the message the reaction belongs to|Not nullable|Foreign key| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
