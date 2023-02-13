@@ -112,6 +112,12 @@ Reaction table
 |username|Reaction sender identification|String, max 64 characters|Username as a string|Not Unique|foreign key| 
 |message_id|Message identification value|Integers|Id of the message the reaction belongs to|Not nullable|Foreign key| 
 
+User table
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|username|String|max 16 characters|User nickname|Unique, not null|Primary Key|
+|password|String|max 32 characters|User password|Not null||
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
