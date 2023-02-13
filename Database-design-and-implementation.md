@@ -86,6 +86,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ||||||| 
 ||||||| 
 
+Thread table saves the thread ID to the database and is used to point to the correct thread.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ID|Thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null| Primary key|
+
+Message table saves the message to the database and relevant information related to that message.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|message_id|Message identification value|Integers|Numerical value which states what message is at question|Unique, not null| Primary key|
+|message_content|Message content|String|Message as a string|X amount of bytes, not null| - |
+|username|Message sender identification|String|User information as a string|X amount of bytes, not null, unique|Foreign key with username|
+|thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null|Foreign key with thread|
+|reply_to_message_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|-|
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
