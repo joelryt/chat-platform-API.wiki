@@ -77,22 +77,13 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-Thread table saves the thread ID to the database and is used to point to the correct thread.
+**Thread table** saves the thread ID to the database and is used to point to the correct thread.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null| Primary key|
 
-Message table saves the message to the database and relevant information related to that message.
+**Message table** saves the message to the database and relevant information related to that message.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -103,7 +94,7 @@ Message table saves the message to the database and relevant information related
 |thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null, cascade on delete|Foreign key with thread|
 |parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
 
-Reaction table
+**Reaction table**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -112,19 +103,17 @@ Reaction table
 |username|Reaction sender identification|String, max 64 characters|Username as a string|Not Unique|foreign key| 
 |message_id|Message identification value|Integers|Id of the message the reaction belongs to|Not nullable|Foreign key| 
 
-User table
+**User table**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |username|String|max 16 characters|User nickname|Unique, not null|Primary Key|
-|password|String|max 32 characters|User password|Not null||
+|password|String|max 32 characters|User password|Not null|-|
 
-Media Table
+**Media Table**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |media_url|String|max 128 characters|Direct web URL to media|Unique, Not Null|Primary Key| 
 |message_id|Message identification value|Integers|ID of the message that contained the media link|Not Null|Foreign Key| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ![ChatAPIdbmodel1](https://user-images.githubusercontent.com/44393530/218570023-981382b7-62be-4027-a2b4-40a4d742eea1.PNG)
 
