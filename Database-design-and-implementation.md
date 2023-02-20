@@ -157,8 +157,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Thread & Message|Joonas Tuutijärvi|4h| 
-|Reaction|Lauri Klemettilä|3h| 
-|User|Joel Rytkönen|4h| 
-|Media|Jere Kinnunen|4h| 
+|Thread & Message Class, Design and Integration of Database models|Joonas Tuutijärvi|4h| 
+|Reaction Class, Design and Integration of Database models|Lauri Klemettilä|3h| 
+|User Class, Design and Integration of Database models|Joel Rytkönen|4h| 
+|Media Class, Design and Integration of Database models, Search for ways to implement media|Jere Kinnunen|4h| 
 |||| 
