@@ -159,6 +159,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:----------:|:----------------:|
 |Thread & Message Class, Design and Integration of Database models|Joonas Tuutijärvi|4h| 
 |Reaction Class, Design and Integration of Database models|Lauri Klemettilä|3h| 
-|User Class, Design and Integration of Database models|Joel Rytkönen|4h| 
+|User Class, Design and Integration of Database models, Database and test scripts|Joel Rytkönen|4h| 
 |Media Class, Design and Integration of Database models, Search for ways to implement media|Jere Kinnunen|4h| 
 |||| 
