@@ -90,8 +90,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |message_id|Message identification value|Integers|Numerical value which states what message is at question|Unique, not null| Primary key|
 |message_content|Message content|String maximum 500 characters|Message as a string|X amount of bytes, not null| - |
 |timestamp|time of send message|Datetime value|Time of the message|not null| - |
-|sender|Message sender identification|String maximum 16 characters|User information as a string|X amount of bytes, not null, unique, cascade on delete|Foreign key with user|
-|thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null, cascade on delete|Foreign key with thread|
+|sender|Message sender identification|String maximum 16 characters|User information as a string|X amount of bytes, not null, cascade on delete|Foreign key with user|
+|thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|not null, cascade on delete|Foreign key with thread|
 |parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
 
 **Reaction table**
