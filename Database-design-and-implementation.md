@@ -90,7 +90,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |message_id|Message identification value|Integers|Numerical value which states what message is at question|Unique, not null| Primary key|
 |message_content|Message content|String maximum 500 characters|Message as a string|X amount of bytes, not null| - |
 |timestamp|time of send message|Datetime value|Time of the message|not null| - |
-|sender|Message sender identification|String maximum 16 characters|User information as a string|X amount of bytes, not null, cascade on delete|Foreign key with user|
+|sender_id|Message sender identification|Integers|User id|not null, cascade on delete|Foreign key with user|
 |thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|not null, cascade on delete|Foreign key with thread|
 |parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
 
@@ -100,7 +100,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |reaction_id|Reaction identification value|Integers|Numerical value that states which reaction is at question|Unique|Primary Key|
 |reaction_type|Reaction type value|integers|Numerical value of which type of reaction this is|not unique, not nullable|-| 
-|username|Reaction sender identification|String, max 64 characters|Username as a string|Not Unique|foreign key| 
+|user_id|Reaction sender identification|Integers|User id|Not Unique, not nullable|foreign key| 
 |message_id|Message identification value|Integers|Id of the message the reaction belongs to|Not nullable|Foreign key| 
 
 **User table**
