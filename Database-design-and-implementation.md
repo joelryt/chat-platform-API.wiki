@@ -106,7 +106,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **User table**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|username|String|max 16 characters|User nickname|Unique, not null|Primary Key|
+|id|Integer|-|Unique id for the user|Unique, not null|Primary Key|
+|username|String|max 16 characters|User nickname|Unique, not null|-|
 |password|String|max 32 characters|User password|Not null|-|
 
 **Media Table**
