@@ -82,6 +82,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null| Primary key|
+|title|String|Max 200 characters|Thread title/topic|Not null| - |
 
 **Message table** saves the message to the database and relevant information related to that message.
 
