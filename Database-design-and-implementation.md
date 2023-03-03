@@ -109,13 +109,19 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|-|Unique id for the user|Unique, not null|Primary Key|
 |username|String|max 16 characters|User nickname|Unique, not null|-|
-|password|String|max 32 characters|User password|Not null|-|
+|password|String|max 32 characters|Hashed user password|Not null|-|
 
 **Media Table**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |media_url|String|max 128 characters|Direct web URL to media|Unique, Not Null|Primary Key| 
 |message_id|Message identification value|Integers|ID of the message that contained the media link|Not Null|Foreign Key| 
+
+**ApiKey Table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|key|String|max 100 characters|Hashed API key|Unique, Not Null|Primary Key| 
+|user_id|Integer| - |ID of the user that the key is connected to|Nullable|Foreign Key| 
 
 ![ChatAPIdbmodel1](https://user-images.githubusercontent.com/44393530/218570023-981382b7-62be-4027-a2b4-40a4d742eea1.PNG)
 
