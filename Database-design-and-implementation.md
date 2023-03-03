@@ -123,7 +123,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |key|String|max 100 characters|Hashed API key|Unique, Not Null|Primary Key| 
 |user_id|Integer| - |ID of the user that the key is connected to|Nullable|Foreign Key| 
 
-![ChatAPIdbmodel1](https://user-images.githubusercontent.com/44393530/218570023-981382b7-62be-4027-a2b4-40a4d742eea1.PNG)
+![ChatAPIdbmodel3](https://user-images.githubusercontent.com/44393530/222772550-7466d3a0-498b-47bd-937e-ea53e2b83b41.PNG)
+
 
 
 ---
