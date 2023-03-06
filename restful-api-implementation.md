@@ -56,8 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Reaction              |/reactions/<reaction:reaction>/|Implementes the reaction class. Is used to manage reactions to messages, including creating new reactions, retrieving, updating and deleting existing reactions.| GET, POST, PUT, DELETE |             |
-|Resource Name 2       |              |                      |                      |             |
+|ReactionCollection|/reactions/|Implements the reaction class. Is used to manage reactions to messages, including creating new reactions, retrieving, updating and deleting existing reactions.|POST|             |
+|ReactionItem|/reactions/<reaction:reaction>/|Individual Reactions|GET, PUT, DELETE|             |
+|MessageCollection|/messages/|Collection of all messages|POST|             |
+|MessageItem|/messages/<message:message>|Individual messages|GET, PUT, DELETE |             |
+|UserCollection|/users/|Collection of all users|POST|             |
+|UserItem|/users/<user:user>|Individual users|GET, PUT, DELETE|             |
+|MediaCollection|/media/|All posted media|POST|             |
+|MediaItem|/media/<media:media>|Individual media posts|GET, PUT, DELETE|             |
+|ThreadCollection|/threads/|Collection of all threads|POST|             |
+|ThreadItemn|/threads/<thread:thread>|Individual threads|GET, PUT, DELETE|             |
 
 ---
 
