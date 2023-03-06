@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
+|Reaction              |/reactions/<reaction:reaction>/|Implementes the reaction class. Is used to manage reactions to messages, including creating new reactions, retrieving, updating and deleting existing reactions.| GET, POST, PUT, DELETE |             |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
