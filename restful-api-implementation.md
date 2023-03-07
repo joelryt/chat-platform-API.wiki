@@ -213,11 +213,11 @@ To have a uniform implementation across resources, each of the resources uses sc
 
 
 *Media*  
-Reruired properties: media_url, message_id  
+Reruired properties: <strong>media_url, message_id</strong>  
   
-media_url:  
+<strong>media_url:</strong>  
 type has to be string, maximum length 128 character and format is URI. Regular expressions is used to check that the url ends with '.jpg' or '.png'  
-message_id:  
+<strong>message_id:</strong>  
 type has to be integer  
 
 
