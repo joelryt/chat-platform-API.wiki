@@ -159,7 +159,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Each resource is adressable via their POST, GET, PUT and DELETE features. No active connection or stateful session data is needed to keep a user logged in. All data is accessed and modified via requests.
 
 ---
 
@@ -188,7 +188,11 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+Message, User, Thread, Reaction and Media use URL converters. Biggest reason to use converters was to have a uniform style and functionality between all resources. For our application we did not see immediate problems with the use of converters.
+
+*Media*  
+-to_python queries results for a matching media_id and returns the result  
+-to_url takes the media resource and returns the media_id as a string  
 
 ---
 
@@ -205,7 +209,18 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+To have a uniform implementation across resources, each of the resources uses schema validation. In our case schemas were useful for API side validation for incoming input.
+
+
+*Media*  
+Reruired properties: media_url, message_id  
+  
+media_url:  
+type has to be string, maximum length 128 character and format is URI. Regular expressions is used to check that the url ends with '.jpg' or '.png'  
+message_id:  
+type has to be integer  
+
+
 
 ---
 
@@ -222,7 +237,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+
 
 ---
 
@@ -246,9 +261,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|User Resources, Authentication, Pytest setup and database tests|Joel Rytkönen|15| 
+|Thread and Message Resources, additional tests|Joonas Tuutijärvi|10| 
+|Reaction Resources, additional tests|Lauri Klementtilä|10| 
+|Media Resources, additional tests|Jere Kinnunen|10| 
 
 
