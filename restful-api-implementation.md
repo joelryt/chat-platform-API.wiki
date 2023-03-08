@@ -194,6 +194,11 @@ Message, User, Thread, Reaction and Media use URL converters. Biggest reason to 
 -to_python queries results for a matching media_id and returns the result  
 -to_url takes the media resource and returns the media_id as a string  
 
+*User*
+-username attribute is used to create the URL for user items
+-to_python uses username to query the correct user object from database and returns the retrieved user object
+-to_url returns the user object's username attribute
+
 ---
 
 ### Schema Validation
@@ -213,14 +218,20 @@ To have a uniform implementation across resources, each of the resources uses sc
 
 
 *Media*  
-Reruired properties: <strong>media_url, message_id</strong>  
+Required properties: <strong>media_url, message_id</strong>  
   
 <strong>media_url:</strong>  
 type has to be string, maximum length 128 character and format is URI. Regular expressions is used to check that the url ends with '.jpg' or '.png'  
 <strong>message_id:</strong>  
-type has to be integer  
+type has to be integer
 
+*User*<br>
+Required properties: <strong>username, password<strong><br>
 
+<strong>username:<strong><br>
+type: string, max length: 16<br>
+<strong>password:<strong><br>
+type: string, max length: 32
 
 ---
 
@@ -254,7 +265,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Currently authentication is only used on UserItem put and delete methods to prevent editing or deleting user information that one does not have access to. We will try to extend the authentication requirements to modifying and deleting threads, messages, reactions and media.
+
+Authentication requires the API key to be sent in the request headers. Sent API key is hashed and checked against the hashed API key from the database, corresponding to the correct user, and if the hashed keys match, access to the corresponding method is granted.
+
+API keys are distributed by login resource, API key is sent in the response headers when successful login with correct credentials is done. The API key is deleted from the database on logout.
 
 ---
 
