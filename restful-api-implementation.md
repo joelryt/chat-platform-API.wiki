@@ -194,10 +194,10 @@ Message, User, Thread, Reaction and Media use URL converters. Biggest reason to 
 -to_python queries results for a matching media_id and returns the result  
 -to_url takes the media resource and returns the media_id as a string  
 
-*User*
--username attribute is used to create the URL for user items
--to_python uses username to query the correct user object from database and returns the retrieved user object
--to_url returns the user object's username attribute
+*User*<br>
+-username attribute is used to create the URL for user items<br>
+-to_python uses username to query the correct user object from database and returns the retrieved user object<br>
+-to_url returns the user object's username attribute<br>
 
 ---
 
