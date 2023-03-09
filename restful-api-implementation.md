@@ -242,9 +242,9 @@ type: string, max length: 32
 Required properties: <strong>reaction_type, user_id, message_id<strong><br>
 
 <strong>reaction_type:<strong><br>
-type: integer
+type: integer<br>
 <strong>user_id:<strong><br>
-type: integer
+type: integer<br>
 <strong>message_id:<strong><br>
 type: integer
 
