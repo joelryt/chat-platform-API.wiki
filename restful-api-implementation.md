@@ -238,8 +238,8 @@ type: string, max length: 16<br>
 <strong>password:<strong><br>
 type: string, max length: 32
 
-*Reactoin*<br>
-Required properties: <strong>username, password<strong><br>
+*Reaction*<br>
+Required properties: <strong>reaction_type, user_id, message_id<strong><br>
 
 <strong>reaction_type:<strong><br>
 type: integer
