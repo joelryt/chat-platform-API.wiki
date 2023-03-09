@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|ReactionCollection|/reactions/|Implements the reaction class. Is used to manage reactions to messages, including creating new reactions, retrieving, updating and deleting existing reactions.|POST|             |
+|ReactionCollection|/reactions/|Collection of all Reactions|POST|             |
 |ReactionItem|/reactions/<reaction:reaction>/|Individual Reactions|GET, PUT, DELETE|             |
 |MessageCollection|/messages/|Collection of all messages|POST|             |
 |MessageItem|/messages/<message:message>|Individual messages|GET, PUT, DELETE |             |
@@ -199,6 +199,11 @@ Message, User, Thread, Reaction and Media use URL converters. Biggest reason to 
 -to_python uses username to query the correct user object from database and returns the retrieved user object<br>
 -to_url returns the user object's username attribute<br>
 
+*Reaction*<br>
+-reaction_id attribute is used to create the URL for reactions<br>
+-to_python queries by reaction_id to retrieve the reaction object<br>
+-to_url returns the reaction object's reaction_id attribute<br>
+
 ---
 
 ### Schema Validation
@@ -232,6 +237,16 @@ Required properties: <strong>username, password<strong><br>
 type: string, max length: 16<br>
 <strong>password:<strong><br>
 type: string, max length: 32
+
+*Reactoin*<br>
+Required properties: <strong>username, password<strong><br>
+
+<strong>reaction_type:<strong><br>
+type: integer
+<strong>user_id:<strong><br>
+type: integer
+<strong>message_id:<strong><br>
+type: integer
 
 ---
 
