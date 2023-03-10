@@ -318,6 +318,7 @@ Currently authentication is only used on UserItem put and delete methods to prev
 Authentication requires the API key to be sent in the request headers. Sent API key is hashed and checked against the hashed API key from the database, corresponding to the correct user, and if the hashed keys match, access to the corresponding method is granted.
 
 API keys are distributed when new users are created. The API key is sent in the UserCollection post method response headers on successful user creation. API key is deleted when the corresponding user is deleted.
+
 ---
 
 ## Resources allocation
