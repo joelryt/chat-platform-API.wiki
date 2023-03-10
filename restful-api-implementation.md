@@ -194,17 +194,13 @@ Message, User, Thread, Reaction and Media use URL converters. Biggest reason to 
 -to_python queries results for a matching media_id and returns the result  
 -to_url takes the media resource and returns the media_id as a string  
 
-*Message*
-  
+*Message*  
+-to_python queries results for a matching message_id and returns the result  
+-to_url takes the message resource and returns the message_id as a string  
 
--to_python queries results for a matching message_id and returns the result
--to_url takes the message resource and returns the message_id as a string 
-
-*Thread*
-  
-
--to_python queries results for a matching thread id and returns the result
--to_url takes the thread resource and returns the thread id as a string 
+*Thread*  
+-to_python queries results for a matching thread id and returns the result  
+-to_url takes the thread resource and returns the thread id as a string  
 
 *User*<br>
 -username attribute is used to create the URL for user items<br>
