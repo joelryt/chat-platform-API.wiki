@@ -56,16 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|ReactionCollection|/reactions/|Collection of all Reactions|POST|             |
-|ReactionItem|/reactions/\<reaction:reaction\>/|Individual Reactions|GET, PUT, DELETE|             |
-|MessageCollection|/messages/|Collection of all messages|POST|             |
-|MessageItem|/messages/\<message:message\>/|Individual messages|GET, PUT, DELETE |             |
-|UserCollection|/users/|Collection of all users|POST|             |
-|UserItem|/users/\<user:user\>/|Individual users|GET, PUT, DELETE|             |
-|MediaCollection|/media/|All posted media|POST|             |
-|MediaItem|/media/\<media:media\>/|Individual media posts|GET, PUT, DELETE|             |
-|ThreadCollection|/threads/|Collection of all threads|POST|             |
-|ThreadItemn|/threads/\<thread:thread\>/|Individual threads|GET, PUT, DELETE|             |
+|ReactionCollection|/reactions/|Collection of all Reactions|POST|:heavy_check_mark:|
+|ReactionItem|/reactions/\<reaction:reaction\>/|Individual Reactions|GET, PUT, DELETE|:heavy_check_mark:|
+|MessageCollection|/messages/|Collection of all messages|POST|:heavy_check_mark:|
+|MessageItem|/messages/\<message:message\>/|Individual messages|GET, PUT, DELETE |:heavy_check_mark:|
+|UserCollection|/users/|Collection of all users|POST|:heavy_check_mark:|
+|UserItem|/users/\<user:user\>/|Individual users|GET, PUT, DELETE|:heavy_check_mark:|
+|MediaCollection|/media/|All posted media|POST|:heavy_check_mark:|
+|MediaItem|/media/\<media:media\>/|Individual media posts|GET, PUT, DELETE|:heavy_check_mark:|
+|ThreadCollection|/threads/|Collection of all threads|POST|:heavy_check_mark:|
+|ThreadItemn|/threads/\<thread:thread\>/|Individual threads|GET, PUT, DELETE|:heavy_check_mark:|
 
 ---
 
