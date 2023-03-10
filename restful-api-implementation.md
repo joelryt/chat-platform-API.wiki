@@ -195,10 +195,14 @@ Message, User, Thread, Reaction and Media use URL converters. Biggest reason to 
 -to_url takes the media resource and returns the media_id as a string  
 
 *Message*
+  
+
 -to_python queries results for a matching message_id and returns the result
 -to_url takes the message resource and returns the message_id as a string 
 
 *Thread*
+  
+
 -to_python queries results for a matching thread id and returns the result
 -to_url takes the thread resource and returns the thread id as a string 
 
@@ -239,18 +243,28 @@ type has to be string, maximum length 128 character and format is URI. Regular e
 type has to be integer
 
 *Message*  
-Required properties: <strong>message_url, message_id</strong>  
+Required properties: <strong>message_id, message_content, timestamp, sender_id, thread_id, parent_id</strong>  
   
-<strong>message_url:</strong>  
-type has to be string, maximum length 128 character and format is URI.  
 <strong>message_id:</strong>  
-type has to be integer
+type has to be integer  
+<strong>message_content:</strong>  
+type has to be string, maximum length 500 character.  
+<strong>timestamp:</strong>  
+type has to be datetime  
+<strong>sender_id:</strong>  
+type has to be integer  
+<strong>thread_id:</strong>  
+type has to be integer  
+<strong>parent_id:</strong>  
+type has to be integer  
 
 *Thread*  
-Required properties: <strong>Thread_url</strong>  
+Required properties: <strong>id, title</strong>  
   
-<strong>Thread_url:</strong>  
-type has to be string, format is URI.
+<strong>id:</strong>  
+type has to be interger  
+<strong>tittle:</strong>  
+type has to be string, max length 200.    
 
 
 *User*<br>
