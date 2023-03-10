@@ -238,6 +238,21 @@ type has to be string, maximum length 128 character and format is URI. Regular e
 <strong>message_id:</strong>  
 type has to be integer
 
+*Message*  
+Required properties: <strong>message_url, message_id</strong>  
+  
+<strong>message_url:</strong>  
+type has to be string, maximum length 128 character and format is URI.  
+<strong>message_id:</strong>  
+type has to be integer
+
+*Thread*  
+Required properties: <strong>Thread_url</strong>  
+  
+<strong>Thread_url:</strong>  
+type has to be string, format is URI.
+
+
 *User*<br>
 Required properties: <strong>username, password<strong><br>
 
