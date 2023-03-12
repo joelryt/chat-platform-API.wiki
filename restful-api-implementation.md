@@ -56,8 +56,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|ReactionCollection|/reactions/|Collection of all Reactions|POST|:heavy_check_mark:|
+|ReactionItem|/reactions/\<reaction:reaction\>/|Individual Reactions|GET, PUT, DELETE|:heavy_check_mark:|
+|MessageCollection|/messages/|Collection of all messages|POST|:heavy_check_mark:|
+|MessageItem|/messages/\<message:message\>/|Individual messages|GET, PUT, DELETE |:heavy_check_mark:|
+|UserCollection|/users/|Collection of all users|POST|:heavy_check_mark:|
+|UserItem|/users/\<user:user\>/|Individual users|GET, PUT, DELETE|:heavy_check_mark:|
+|MediaCollection|/media/|All posted media|POST|:heavy_check_mark:|
+|MediaItem|/media/\<media:media\>/|Individual media posts|GET, PUT, DELETE|:heavy_check_mark:|
+|ThreadCollection|/threads/|Collection of all threads|POST|:heavy_check_mark:|
+|ThreadItemn|/threads/\<thread:thread\>/|Individual threads|GET, PUT, DELETE|:heavy_check_mark:|
 
 ---
 
@@ -151,7 +159,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Each resource is adressable via their POST, GET, PUT and DELETE features. No active connection or stateful session data is needed to keep a user logged in. All data is accessed and modified via requests.
 
 ---
 
@@ -180,7 +188,29 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+Message, User, Thread, Reaction and Media use URL converters. Biggest reason to use converters was to have a uniform style and functionality between all resources. For our application we did not see immediate problems with the use of converters.
+
+*Media*  
+-to_python queries results for a matching media_id and returns the result  
+-to_url takes the media resource and returns the media_id as a string  
+
+*Message*  
+-to_python queries results for a matching message_id and returns the result  
+-to_url takes the message resource and returns the message_id as a string  
+
+*Thread*  
+-to_python queries results for a matching thread id and returns the result  
+-to_url takes the thread resource and returns the thread id as a string  
+
+*User*<br>
+-username attribute is used to create the URL for user items<br>
+-to_python uses username to query the correct user object from database and returns the retrieved user object<br>
+-to_url returns the user object's username attribute<br>
+
+*Reaction*<br>
+-reaction_id attribute is used to create the URL for reactions<br>
+-to_python queries by reaction_id to retrieve the reaction object<br>
+-to_url returns the reaction object's reaction_id attribute<br>
 
 ---
 
@@ -197,7 +227,59 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+To have a uniform implementation across resources, each of the resources uses schema validation. In our case schemas were useful for API side validation for incoming input.
+
+
+*Media*  
+Required properties: <strong>media_url, message_id</strong>  
+  
+<strong>media_url:</strong>  
+type has to be string, maximum length 128 character and format is URI. Regular expressions is used to check that the url ends with '.jpg' or '.png'  
+<strong>message_id:</strong>  
+type has to be integer
+
+*Message*  
+Required properties: <strong>message_id, message_content, timestamp, sender_id, thread_id, parent_id</strong>  
+  
+<strong>message_id:</strong>  
+type has to be integer  
+<strong>message_content:</strong>  
+type has to be string, maximum length 500 character.  
+<strong>timestamp:</strong>  
+type has to be datetime  
+<strong>sender_id:</strong>  
+type has to be integer  
+<strong>thread_id:</strong>  
+type has to be integer  
+<strong>parent_id:</strong>  
+type has to be integer  
+
+*Thread*  
+Required properties: <strong>id, title</strong>  
+  
+<strong>id:</strong>  
+type has to be interger  
+<strong>tittle:</strong>  
+type has to be string, max length 200.    
+
+
+*User*<br>
+Required properties: <strong>username, password<strong><br>
+
+<strong>username:<strong><br>
+type: string, max length: 16<br>
+<strong>password:<strong><br>
+type: string, max length: 32
+
+*Reaction*<br>
+Required properties: <strong>reaction_type, user_id, message_id<strong><br>
+
+<strong>reaction_type:<strong><br>
+type: integer<br>
+<strong>user_id:<strong><br>
+type: integer<br>
+<strong>message_id:<strong><br>
+type: integer
 
 ---
 
@@ -214,7 +296,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+
 
 ---
 
@@ -231,16 +313,20 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Currently authentication is only used on UserItem put and delete methods to prevent editing or deleting user information that one does not have access to. We will try to extend the authentication requirements to modifying and deleting threads, messages, reactions and media.
+
+Authentication requires the API key to be sent in the request headers. Sent API key is hashed and checked against the hashed API key from the database, corresponding to the correct user, and if the hashed keys match, access to the corresponding method is granted.
+
+API keys are distributed when new users are created. The API key is sent in the UserCollection post method response headers on successful user creation. API key is deleted when the corresponding user is deleted.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|User Resources, Authentication, Pytest setup and database tests|Joel Rytkönen|15| 
+|Thread and Message Resources, additional tests|Joonas Tuutijärvi|10| 
+|Reaction Resources, additional tests|Lauri Klementtilä|10| 
+|Media Resources, additional tests|Jere Kinnunen|10| 
 
 

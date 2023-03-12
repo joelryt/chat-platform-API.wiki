@@ -77,16 +77,55 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+**Thread table** saves the thread ID to the database and is used to point to the correct thread.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|ID|Thread identification value|Integers|Numerical value which states what thread is at question|Unique, not null| Primary key|
+|title|String|Max 200 characters|Thread title/topic|Not null| - |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+**Message table** saves the message to the database and relevant information related to that message.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|message_id|Message identification value|Integers|Numerical value which states what message is at question|Unique, not null| Primary key|
+|message_content|Message content|String maximum 500 characters|Message as a string|X amount of bytes, not null| - |
+|timestamp|time of send message|Datetime value|Time of the message|not null| - |
+|sender_id|Message sender identification|Integers|User id|not null, cascade on delete|Foreign key with user|
+|thread_ID|thread identification value|Integers|Numerical value which states what thread is at question|not null, cascade on delete|Foreign key with thread|
+|parent_ID|Message identification value|Integers|Numerical value which states what message is being repplied to|-|Cascades on delete, foreign key with message id|
+
+**Reaction table**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|reaction_id|Reaction identification value|Integers|Numerical value that states which reaction is at question|Unique|Primary Key|
+|reaction_type|Reaction type value|integers|Numerical value of which type of reaction this is|not unique, not nullable|-| 
+|user_id|Reaction sender identification|Integers|User id|Not Unique, not nullable|foreign key| 
+|message_id|Message identification value|Integers|Id of the message the reaction belongs to|Not nullable|Foreign key| 
+
+**User table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|-|Unique id for the user|Unique, not null|Primary Key|
+|username|String|max 16 characters|User nickname|Unique, not null|-|
+|password|String|max 32 characters|Hashed user password|Not null|-|
+
+**Media Table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|media_url|String|max 128 characters|Direct web URL to media|Unique, Not Null|Primary Key| 
+|message_id|Message identification value|Integers|ID of the message that contained the media link|Not Null|Foreign Key| 
+
+**ApiKey Table**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|key|String|max 100 characters|Hashed API key|Unique, Not Null|Primary Key| 
+|user_id|Integer| - |ID of the user that the key is connected to|Nullable|Foreign Key| 
+
+![ChatAPIdbmodel3](https://user-images.githubusercontent.com/44393530/222772550-7466d3a0-498b-47bd-937e-ea53e2b83b41.PNG)
+
+
 
 ---
 
@@ -127,8 +166,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Thread & Message Class, Design and Integration of Database models|Joonas Tuutijärvi|4h| 
+|Reaction Class, Design and Integration of Database models|Lauri Klemettilä|3h| 
+|User Class, Design and Integration of Database models, Database and test scripts|Joel Rytkönen|4h| 
+|Media Class, Design and Integration of Database models, Search for ways to implement media|Jere Kinnunen|4h| 
 |||| 
