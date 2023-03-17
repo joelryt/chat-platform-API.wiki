@@ -56,9 +56,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|ReactionCollection|/reactions/|Collection of all Reactions|POST|:heavy_check_mark:|
+|ReactionCollection|/reactions/|Collection of all Reactions|GET, POST|:heavy_check_mark:|
 |ReactionItem|/reactions/\<reaction:reaction\>/|Individual Reactions|GET, PUT, DELETE|:heavy_check_mark:|
-|MessageCollection|/messages/|Collection of all messages|POST|:heavy_check_mark:|
+|MessageCollection|/messages/|Collection of all messages|GET, POST|:heavy_check_mark:|
 |MessageItem|/messages/\<message:message\>/|Individual messages|GET, PUT, DELETE |:heavy_check_mark:|
 |UserCollection|/users/|Collection of all users|POST|:heavy_check_mark:|
 |UserItem|/users/\<user:user\>/|Individual users|GET, PUT, DELETE|:heavy_check_mark:|
