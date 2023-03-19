@@ -56,8 +56,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|ReactionCollection|/reactions/|Collection of all Reactions|GET, POST|:heavy_check_mark:|
-|ReactionItem|/reactions/\<reaction:reaction\>/|Individual Reactions|GET, PUT, DELETE|:heavy_check_mark:|
+|ReactionCollection|/threads/<thread:thread>/messages/<message:message>/reactions/|Collection of all Reactions|GET, POST|:heavy_check_mark:|
+|ReactionItem|/threads/<thread:thread>/messages/<message:message>/reactions/<reaction:reaction>/|Individual Reactions|GET, PUT, DELETE|:heavy_check_mark:|
 |MessageCollection|/messages/|Collection of all messages|GET, POST|:heavy_check_mark:|
 |MessageItem|/messages/\<message:message\>/|Individual messages|GET, PUT, DELETE |:heavy_check_mark:|
 |UserCollection|/users/|Collection of all users|POST|:heavy_check_mark:|
