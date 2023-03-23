@@ -64,8 +64,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |UserItem|/users/\<user:user\>/|Individual users|GET, PUT, DELETE|:heavy_check_mark:|
 |MediaCollection|/media/|All posted media|POST|:heavy_check_mark:|
 |MediaItem|/media/\<media:media\>/|Individual media posts|GET, PUT, DELETE|:heavy_check_mark:|
-|ThreadCollection|/threads/|Collection of all threads|POST|:heavy_check_mark:|
-|ThreadItemn|/threads/\<thread:thread\>/|Individual threads|GET, PUT, DELETE|:heavy_check_mark:|
+|ThreadCollection|/threads/|Collection of all threads|GET, POST|:heavy_check_mark:|
+|ThreadItem|/threads/\<thread:thread\>/|Individual threads|GET, PUT, DELETE|:heavy_check_mark:|
 
 ---
 
