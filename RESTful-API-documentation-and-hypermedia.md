@@ -98,7 +98,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+https://github.com/joelryt/chat-platform-API/blob/main/doc/documentation.yml
 
 
 ---
