@@ -159,7 +159,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-Each resource is adressable via their POST, GET, PUT and DELETE features. No active connection or stateful session data is needed to keep a user logged in. All data is accessed and modified via requests.
+Each resource is adressable via their POST, GET, PUT and DELETE features. No active connection or stateful session data is needed to keep a user logged in. API has different endpoints for multiple resources. Each resource is identifiable via a unique identifier. The system contains layers; for example threads contain messages, and messages contain reactions. Resources have uniform responses to addressable actions.
 
 ---
 
