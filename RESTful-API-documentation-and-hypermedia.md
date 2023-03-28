@@ -126,7 +126,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Hypermedia Plan, Docstrings and YML for Users|Joel Rytkönen|6h| 
+|Docstrings and YML for Theads/Messages|Joonas Tuutijärvi|4h| 
+|Docstrings and YML for Reactions|Lauri Klementtilä|4h| 
+|Docstrings and YML for Media|Jere Kinnunen|4h| 
