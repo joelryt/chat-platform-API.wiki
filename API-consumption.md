@@ -113,16 +113,14 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </summary>
 
 <bloquote>
-
-![screen_workflow](https://user-images.githubusercontent.com/59693911/235500810-2b2f5916-13f1-4c6b-8507-05ebb1eea1a2.jpg)
-
+Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?) 
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Add your diagrams here*
+![screen_workflow](https://user-images.githubusercontent.com/59693911/235500810-2b2f5916-13f1-4c6b-8507-05ebb1eea1a2.jpg)
 
 ## Client implementation
 
