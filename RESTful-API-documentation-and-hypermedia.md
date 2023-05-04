@@ -118,7 +118,9 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+The custom link relations threads, reactions, and media are used to get the thread, reaction, and media collections created by a specific user. These are separated from the standard collection relation, as they are separated per user, so they are different from the respective collection relations. The user link relation is used to get from user specific thread, reaction or media collections to the user that these collections belong to.
+
+Connectedness is achieved, as there are no dead ends in the design and there is a path between each of the nodes.
 
 
 ---
