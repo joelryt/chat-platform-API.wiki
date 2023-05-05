@@ -61,7 +61,7 @@ You must provide a description of the application. You must clarify which are th
 ---
 :pencil2: *Write here your application description*
 
-Messaging application build by our team is designed to be simple and effective way to communicate with multiple anonymous individuals. The application allows the user to browse threads, thread messages and their likes, reply to messages, or to like those messages. All of these functionalities are registered behind an user defined username. This guided, simple, and resource effective messaging application matches user needs when the computational power or other limiting factor does not allow for more advanced application. 
+Messaging application build by our team is designed to be simple and effective way to communicate with multiple anonymous individuals. The application allows the user to browse threads, thread messages and their likes, reply to messages, or to like those messages. All of these functionalities are registered behind an user defined username. This guided, simple, and resource effective messaging application matches user needs when the computational power or other limiting factor does not allow for more resource demanding application, such as modern web forum. 
 
 ---
 
