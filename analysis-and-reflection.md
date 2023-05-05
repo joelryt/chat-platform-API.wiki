@@ -52,10 +52,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-
-
-
-:pencil2: *Write here your text*
+First of all, would be to implement all planned functionalities of the application. Foremost of these, would be new thread generation for obvious reasons. Another major improvement would be graphical interface, which could increase system demands, but would significantly improve usability of the application. More advanced GUI platforms could even change the workflow, so that instead of user manually browsing through different threads and actions in a set fashion, user could for example reply to a thread straight from the opening window. This leads us to further improvement, which is more possible actions for the user, such as observing your own replies and messages from the initial screen.
 
 ---
 
@@ -73,9 +70,7 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-
-
-:pencil2: *Write here your text*
+Initial thought after the course is that the scope of the project should have been better planned and the group-work should have been coordinated better. For example, having a common vision for the application within the group on the day 1 would in our opinion simplify the project workflow and allow for more dynamic workflow, in which all members of the group could jump from task to task.
 ---
 
 
@@ -95,7 +90,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+During the project successes and difficulties were heavily tied on strength and weaknesses of the team members. Project was easygoing when task allocation was played to the strengths of the team members, while progress was sluggish when the one or more team member had to learn on the fly. Assignments were helpful on this regard, but differences in interpretation and recollection often forced other members to participate. 
 
 ---
 
