@@ -70,7 +70,9 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
+
 Initial thought after the course is that the scope of the project should have been better planned and the group-work should have been coordinated better. For example, having a common vision for the application within the group on the day 1 would in our opinion simplify the project workflow and allow for more dynamic workflow, in which all members of the group could jump from task to task.
+
 ---
 
 
