@@ -81,8 +81,20 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+![uml](https://user-images.githubusercontent.com/44393530/236959626-4edc9911-a630-442e-9a0b-dc8f4f43bdb0.PNG)
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+Each client session starts with sending a GET to ThreadCollection to find all threads in the database  
+
+Users can edit the thread title (PUT) or delete a thread (DELETE)  
+
+Opening a Thread send GET requests to both Message and Reaction collection, so messages and their information can be displayed  
+
+User will be prompted with message actions menu after choosing a message they want to interact with. Users can POST a reply or a reaction to a message  
+
+After trying to react or write a reply the user will be prompted to enter their username. After entering the username, a GET request is made to the User database. If there is no match found with the inputted username, a new user is created with a POST request.  
+
+Now all necessary information has been gathered and a message or a reaction POST can be made.
+
 
 ---
 
