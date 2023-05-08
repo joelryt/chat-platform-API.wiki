@@ -52,6 +52,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+<strong>API</strong><br>
+For our RESTful API, we noticed that it's not easy to fetch the username of a user for some another resource (e.g., sender of a message) because we are using user id as a foreign key in the other model tables but the user resource URI is using the username. So, if a client sends a GET request for a message, for example, it will get the user id in the response but that id cannot be used to find the corresponding user. To help clients fetch the usernames of the corresponding users that are linked to other resources, the username column should be used as a foreign key in the other model tables, so the username could be directly returned in the GET request responses.
+
+<strong>Client</strong><br>
 First of all, would be to implement all planned functionalities of the application. Foremost of these, would be new thread generation for obvious reasons. Another major improvement would be graphical interface, which could increase system demands, but would significantly improve usability of the application. More advanced GUI platforms could even change the workflow, so that instead of user manually browsing through different threads and actions in a set fashion, user could for example reply to a thread straight from the opening window. This leads us to further improvement, which is more possible actions for the user, such as observing your own replies and messages from the initial screen.
 
 ---
