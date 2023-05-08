@@ -155,7 +155,16 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![kuva](https://user-images.githubusercontent.com/59693911/236869087-7f58a778-187c-4c2e-b9f5-b6a0af67e6e3.png)
+
+![kuva](https://user-images.githubusercontent.com/59693911/236869607-e684edc6-f57b-46b2-b6ab-92bbb5f9d72a.png)
+
+![kuva](https://user-images.githubusercontent.com/59693911/236869779-11b948d9-13d8-42f7-ac15-593b1ab457c5.png)
+
+![kuva](https://user-images.githubusercontent.com/59693911/236871322-561a813d-a895-48ff-ba6f-4b46c2fcf8b3.png)
+
+![kuva](https://user-images.githubusercontent.com/59693911/236871479-a7d98a79-ba6e-4fcd-8619-e3cdf02a55c0.png)
+
 
 ---
 
