@@ -261,8 +261,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Thread related functions, client setup|Joel Rytkönen|10h| 
+|Thread related functions|Lauri Klementtilä|10h| 
+|Message and Reaction related functions|Joonas Tuutijärvi|10h| 
+|Message and Reaction related functions|Jere Kinnunen|10h| 
 |||| 
