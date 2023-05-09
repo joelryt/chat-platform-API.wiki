@@ -116,7 +116,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-We all felt that this 6 month course was mind numbimgly long. Not that there is really a way around it. There was reasonable amount of time given to complete each stage with other courses running in the background. Our group aimed for Grade 3 and we thought that the workload to reach that was manageable. We felt that the exercises were quite helpful during planning on how to move forward with the implementation. We learned a lot about database design, REST, project management etc. Having a stage for documentation was extremely helpful. As said previously, the course was long and we would often forget how we had implemented our database. Using the browser Swagger Editor probably saved hours of extra debugging.
+We all felt that this 6 month course was mind numbimgly long. Not that there is really a way around it. There was reasonable amount of time given to complete each stage with other courses running in the background. Our group aimed for Grade 3 and we thought that the workload to reach that was manageable. We felt that the exercises were quite helpful during planning on how to move forward with the implementation. We learned a lot about database design, REST, project management etc. 
+
+Having a stage for documentation was extremely helpful. As said previously, the course was long and we would often forget how we had implemented our database. Using the browser Swagger Editor probably saved hours of extra debugging.
+
 ---
 
 ## Resources allocation
