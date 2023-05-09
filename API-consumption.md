@@ -81,7 +81,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
-![uml](https://user-images.githubusercontent.com/44393530/236959626-4edc9911-a630-442e-9a0b-dc8f4f43bdb0.PNG)
+![UMLfinal](https://user-images.githubusercontent.com/44393530/237056385-0d037373-5fb3-4a38-ae8a-bcc73b3e0749.PNG)
+
 
 Each client session starts with sending a GET to ThreadCollection to find all threads in the database  
 
