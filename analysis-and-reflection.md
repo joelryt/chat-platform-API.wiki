@@ -125,8 +125,8 @@ Having a stage for documentation was extremely helpful. As said previously, the 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Future work|Joel Rytkönen|1h| 
+|Contributing to overall analysis and reflection|Lauri Klementtilä|1h| 
+|Future work, Comments about the project, Lessons learnt|Joonas Tuutijärvi|1h| 
+|Comments about the course|Jere Kinnunen|1h| 
 |||| 
